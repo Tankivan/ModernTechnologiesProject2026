@@ -1,9 +1,6 @@
 import { useState } from "react";
-import heroImg from "./assets/hero.png";
-import reactLogo from "./assets/react.svg";
-import GithubLogo from "./assets/github-142-svgrepo-com.svg";
-import viteLogo from "./assets/vite.svg";
-import TheThing from "./assets/TheThing.jpg";
+import GithubLogo from "../assets/github-142-svgrepo-com.svg";
+import TheThing from "../assets/TheThing.jpg"
 
 export function Home() {
     const [count, setCount] = useState(0);
