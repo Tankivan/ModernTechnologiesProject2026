@@ -1,6 +1,7 @@
 import { useState } from "react";
 import GithubLogo from "../assets/github-142-svgrepo-com.svg";
 import TheThing from "../assets/TheThing.jpg"
+import { HashRouter as Router, Routes, Route, Link } from 'react-router-dom'
 
 export function Home() {
     const [count, setCount] = useState(0);
@@ -9,6 +10,13 @@ export function Home() {
 
     return (
         <>
+            <nav>
+                <Link to="/blogs">Блоги </Link>
+                <br/>
+                <Link to="/enter">Вход </Link>
+                <br/>
+                <Link to="/registration">Регистрация </Link>
+            </nav>
             <section id="center">
                 <div className="hero">
                     <img
