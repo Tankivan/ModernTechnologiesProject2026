@@ -8,6 +8,20 @@ export function Blogs() {
             <h2> Имя пользователя (с фото)</h2>
             <h2> Время поста</h2>
             <h2> Текст поста</h2>
+            <h1> Добавление блога </h1>
+            <form id="registration">
+                <div>
+                    <label>Картинка</label>
+                    <input type="image"></input>
+                </div>
+                <div>
+                    <label>Текст поста</label>
+                    <input type="text"></input>
+                </div>
+                <div>
+                    <input type="submit" value="Подтвердить"></input>
+                </div>
+            </form>
         </>
     )
 }
